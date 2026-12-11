@@ -19,7 +19,7 @@
 
 ## 🎥 Preview
 
-▶️ **[Watch Screen Recording (`screen rec.mp4`)](https://github.com/isaiFGHJNBVF/EyEIWisai/raw/main/assets/screen%20rec.mp4)**
+![EyEIWisai Live Wallpaper Demo](assets/screen%20rec.gif)
 
 ---
 
@@ -41,7 +41,15 @@ Click below to download the standalone executable directly (no Python installati
 
 👉 **[Download EyEIWisai.exe](https://github.com/isaiFGHJNBVF/EyEIWisai/raw/main/EyEIWisai.exe)**
 
-> **Note:** If Windows SmartScreen shows *"Windows protected your PC"*, click **More info** → **Run anyway**.
+---
+
+## ⚠️ Antivirus & Windows SmartScreen Notice
+
+Because `EyEIWisai.exe` is a standalone executable packaged from Python (`main.py`) and uses native **Windows Win32 APIs** (`user32.dll` and `gdi32.dll` via `ctypes`) to render behind desktop icons and read cursor coordinates, **Windows Defender, Windows SmartScreen, or third-party antivirus software may flag it as a false positive**.
+
+- **100% Open Source:** The complete source code is available in [`main.py`](main.py) for full transparency and inspection.
+- **If Windows SmartScreen appears** (*"Windows protected your PC"*): Click **More info** → **Run anyway**.
+- **If your antivirus blocks the file:** You can safely restore it from quarantine or add an exclusion for `EyEIWisai.exe`.
 
 ---
 
