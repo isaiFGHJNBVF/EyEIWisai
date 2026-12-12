@@ -43,11 +43,18 @@ Click below to download the standalone executable directly (no Python installati
 
 ---
 
+## 🌟 Source Code & Community Milestone
+
+Currently, **EyEIWisai** is distributed as a pre-built Windows executable. **Once this repository reaches strong community support through Stars (⭐) and Downloads (⬇️), the complete Python source code will be officially published and open-sourced in this repository.**
+
+If you enjoy using it, consider leaving a **⭐ Star** on the repository to help unlock the source code release!
+
+---
+
 ## ⚠️ Antivirus & Windows SmartScreen Notice
 
-Because `EyEIWisai.exe` is a standalone executable packaged from Python (`main.py`) and uses native **Windows Win32 APIs** (`user32.dll` and `gdi32.dll` via `ctypes`) to render behind desktop icons and read cursor coordinates, **Windows Defender, Windows SmartScreen, or third-party antivirus software may flag it as a false positive**.
+Because `EyEIWisai.exe` is an unsigned standalone executable packaged from Python and utilizes native **Windows Win32 APIs** (`user32.dll` and `gdi32.dll`) to render behind desktop icons and track cursor coordinates, **Windows Defender, Windows SmartScreen, or third-party antivirus software may flag it as a false positive**.
 
-- **100% Open Source:** The complete source code is available in [`main.py`](main.py) for full transparency and inspection.
 - **If Windows SmartScreen appears** (*"Windows protected your PC"*): Click **More info** → **Run anyway**.
 - **If your antivirus blocks the file:** You can safely restore it from quarantine or add an exclusion for `EyEIWisai.exe`.
 
