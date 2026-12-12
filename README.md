@@ -10,9 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/isaiFGHJNBVF/EyEIWisai/raw/main/EyEIWisai%20setup.bat">
-    <strong>⬇️ Download EyEIWisai setup.bat (All-in-One Installer & Manager)</strong>
+  <a href="https://github.com/isaiFGHJNBVF/EyEIWisai/raw/main/EyEIWisai%20Manager.bat">
+    <strong>⬇️ Download EyEIWisai Manager.bat (All-in-One Installer & Manager)</strong>
   </a>
+  <br/>
+  <sub>If it opens as text in your browser, press <b>Ctrl + S</b> (or right-click → <b>Save link as...</b>) to save it.</sub>
 </p>
 
 ---
@@ -37,12 +39,16 @@
 
 ## 📥 Download & Quick Setup
 
-Click below to download **`EyEIWisai setup.bat`**, which automatically installs, manages, starts, stops, or uninstalls **EyEIWisai** for you:
+Click below to download **`EyEIWisai Manager.bat`**, which automatically installs, manages, starts, stops, or uninstalls **EyEIWisai** for you:
 
-👉 **[Download EyEIWisai setup.bat](https://github.com/isaiFGHJNBVF/EyEIWisai/raw/main/EyEIWisai%20setup.bat)**
+👉 **[Download EyEIWisai Manager.bat](https://github.com/isaiFGHJNBVF/EyEIWisai/raw/main/EyEIWisai%20Manager.bat)**  
+*(If it opens as text, press **`Ctrl + S`** to save it as `EyEIWisai Manager.bat`.)*
 
-### How to Use `EyEIWisai setup.bat`
-1. Download **`EyEIWisai setup.bat`** and double-click it to open the **EyEIWisai Manager**.
+### How to Use `EyEIWisai Manager.bat`
+
+![EyEIWisai Manager Preview](assets/bat%20file.png)
+
+1. Download **`EyEIWisai Manager.bat`** and double-click it to open the **EyEIWisai Manager**.
 2. Choose any of the **4 options**:
    - **`[1]` Install & Setup:** Automatically downloads `EyEIWisai.exe` and places it into `shell:startup` so it runs every time Windows starts.
    - **`[2]` Uninstall:** Stops `EyEIWisai.exe` and deletes it from `shell:startup`.
@@ -61,7 +67,7 @@ If you enjoy using it, consider leaving a **⭐ Star** on the repository to help
 
 ## ⚠️ Antivirus & Windows SmartScreen Notice
 
-Because `EyEIWisai.exe` is an unsigned standalone executable packaged from Python and utilizes native **Windows Win32 APIs** (`user32.dll` and `gdi32.dll`) to render behind desktop icons and track cursor coordinates, **Windows Defender, Windows SmartScreen, or third-party antivirus software may flag it (or `EyEIWisai setup.bat`) as a false positive**.
+Because `EyEIWisai.exe` is an unsigned standalone executable packaged from Python and utilizes native **Windows Win32 APIs** (`user32.dll` and `gdi32.dll`) to render behind desktop icons and track cursor coordinates, **Windows Defender, Windows SmartScreen, or third-party antivirus software may flag it (or `EyEIWisai Manager.bat`) as a false positive**.
 
 - **If Windows SmartScreen appears** (*"Windows protected your PC"*): Click **More info** → **Run anyway**.
 - **If your antivirus blocks the file:** You can safely restore it from quarantine or add an exclusion for `EyEIWisai.exe`.
